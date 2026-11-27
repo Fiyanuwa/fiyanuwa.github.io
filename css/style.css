@@ -59,6 +59,11 @@ body {
 
        footer{
         font-size: 12px;
+        max-width: 60ch;
+        line-height: 1.6;
+        margin: 0 auto;
+        padding: 20px;
+        hyphens: auto;
        }
 
 
