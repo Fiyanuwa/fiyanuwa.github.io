@@ -9,13 +9,16 @@ body {
           text-decoration: none;
         }
 
-        nav{
+        details{
             text-align: center;
+        }
+
+        summary{
             font-family:cursive;
+            font-size: 25px;
         }
 
         ul{
-            display: flex;
             list-style-type: none;
         }
 
