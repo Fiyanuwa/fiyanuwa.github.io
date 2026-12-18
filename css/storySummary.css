@@ -1,0 +1,118 @@
+*{
+  margin: 0;
+  padding: 0;
+  max-width:100%;
+}
+
+body {
+  margin: 25px 15px;
+  background-color: #0b1120;
+  color: #f1f5f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a{
+  text-decoration: none;
+  color: white;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header-img{
+  display:flex;
+  gap: 40px;
+}
+
+header img{
+    width: 200px;
+    height: 200px;
+}
+
+header .header-content{
+  line-height: 1.6;
+  font-size:18px;
+}
+
+header .header-content span{
+  font-size: 12px;
+  background-color: hsl(223, 49%, 20%);
+  padding:6px 12px;
+  border-radius: 20px;
+}
+
+
+.header-content h1 {
+  margin: 10px 0px;
+}
+
+.header-content h3 {
+  margin: 10px;
+}
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.header-content img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50px;
+}
+
+.header-summary{
+  max-width: 75ch;
+  margin-bottom: 10px;
+}
+
+.chapter-list{
+  margin-top: 20px;
+}
+
+.chapter-list .chapter-con {
+  padding: 15px;
+  background-color: hsl(223, 49%, 10%);
+  margin: 25px 0px;
+  display: flex;
+  gap: 30px;
+  max-height: 60px;
+  align-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.chapter-list .chapter-con:hover{
+  transform: translateY(-2px);
+  scale(1.01);
+}
+
+.chapter-list .chapter-no{
+  background-color: hsl(223, 49%, 20%);
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+
+footer{
+  text-align: center;
+}
+
+.chapter-list .chapter-subtitle{
+color: #f1f5f9a2;
+}
+
+@media(width <= 768px){
+
+  header {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+}

@@ -1,75 +1,83 @@
 body {
-            background-color: #0b1120;
-            color: #F1F5F9;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+  background-color: #0b1120;
+  color: #f1f5f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
 
-        a , a:hover{
-          color: #F1F5F9;
-          text-decoration: none;
-        }
+a,
+a:hover {
+  color: #f1f5f9;
+  text-decoration: none;
+}
 
-        details{
-            text-align: center;
-        }
+details summary{
+  text-align: center;
+}
 
-        summary{
-            font-family:cursive;
-            font-size: 25px;
-        }
+summary {
+  font-family: cursive;
+  font-size: 25px;
+}
 
-        ul{
-            list-style-type: none;
-            display: flex;
-            justify-content: center;
-            gap: 50px;
-        }
+ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
 
-        li{
-            padding: 10px;
-        }
+li {
+  padding: 10px;
+}
 
-        header, .btn-div{
-            display:flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px;
-        }
+header,
+.btn-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
 
-        .next{
-            font-size: 30px;
-            color:white;
-        }
+.next {
+  font-size: 30px;
+  color: white;
+}
 
+.summary-nav {
+  font-size: 20px;
+}
 
-        .content{
-            max-width: 65ch;
-            line-height: 1.6;
-            margin: 0 auto;
-            padding: 20px;
-            hyphens: auto;
-        }
+.content {
+  max-width: 65ch;
+  line-height: 1.6;
+  margin: 0 auto;
+  padding: 20px;
+  hyphens: auto;
+}
 
-        .btn{
-            display: flex;
-            justify-content: flex-end;
-        }
+.next-sum {
+  font-size: 20px;
+  margin: 20px 10px;
+}
 
-        .c2-center{
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height:70vh;
-        }
+.btn {
+  display: flex;
+  justify-content: flex-end;
+}
 
-       footer{
-        font-size: 12px;
-        max-width: 60ch;
-        line-height: 1.6;
-        margin: 0 auto;
-        padding: 20px;
-        hyphens: auto;
-       }
+.c2-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
 
-
+footer {
+  font-size: 12px;
+  max-width: 60ch;
+  line-height: 1.6;
+  margin: 0 auto;
+  padding: 20px;
+  hyphens: auto;
+}
